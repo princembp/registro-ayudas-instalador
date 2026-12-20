@@ -14,7 +14,3 @@
 4. Inicia sesión solo con la cuenta oficial.
 
 <p align="center"><img src="instalador.png" width="460" alt="Ventana del instalador"></p>
-
-## Desinstalar
-
-En **Configuración → Aplicaciones**, busca "Registro de Ayudas". Se quita el programa y la sesión guardada en ese ordenador. Las ayudas no se borran.
