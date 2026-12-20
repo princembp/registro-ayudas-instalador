@@ -2,7 +2,7 @@
 
 <h1 align="center">Registro de Ayudas</h1>
 
-<p align="center">Instalador para Windows · Ayuntamiento de Fayón</p>
+<p align="center">Instalador para Windows del Ayuntamiento de Fayón</p>
 
 <p align="center"><a href="https://github.com/princembp/registro-ayudas-instalador/releases/latest/download/RegistroAyudas-Setup.exe"><b>Descargar el instalador</b></a></p>
 
