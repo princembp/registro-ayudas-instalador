@@ -9,7 +9,7 @@
 ## Instalación
 
 1. Descarga `RegistroAyudas-Setup.exe` y ábrelo.
-2. Si aparece «Windows protegió su PC», pulsa **Más información** y después **Ejecutar de todas formas**. Sale porque el instalador no lleva firma digital.
+2. Si aparece ""Windows protegió su PC"", pulsa **Más información** y después **Ejecutar de todas formas**. Sale porque el instalador no lleva firma digital.
 3. Pulsa **Instalar** y después **Abrir**.
 4. Inicia sesión solo con la cuenta oficial.
 
@@ -23,4 +23,4 @@
 
 ## Desinstalar
 
-En **Configuración → Aplicaciones**, busca «Registro de Ayudas». Se quita el programa y la sesión guardada en ese ordenador. Las ayudas no se borran.
+En **Configuración → Aplicaciones**, busca ""Registro de Ayudas"". Se quita el programa y la sesión guardada en ese ordenador. Las ayudas no se borran.
